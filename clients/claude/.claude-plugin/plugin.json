@@ -1,0 +1,20 @@
+{
+  "name": "courtfit",
+  "version": "2.0.0",
+  "author": {
+    "name": "David Batista",
+    "email": "support@courtfit.app",
+    "url": "https://courtfit.app"
+  },
+  "homepage": "https://courtfit.app",
+  "privacyPolicyUrl": "https://plugin.courtfit.app/privacy",
+  "repository": "https://github.com/davidmosiah/courtfit-plugin",
+  "keywords": [
+    "tennis",
+    "strength",
+    "exercise",
+    "anatomy"
+  ],
+  "displayName": "CourtFit",
+  "description": "Look up tennis strength exercises and adapt an adult session to confirmed equipment, time and match timing. Teaching in English, Portuguese and Spanish."
+}
