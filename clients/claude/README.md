@@ -10,7 +10,7 @@ For a session, share only the time, equipment and supports available, experience
 
 ## Connect
 
-The plugin root is `clients/claude` in the [public CourtFit repository](https://github.com/davidmosiah/courtfit-plugin). A compatible host loads the tennis training skill and the remote HTTP server declared in `.mcp.json`. Review the remote connection and any permissions your client requests. No CourtFit login or API key is required. The host may require an account or plan.
+The plugin root is `clients/claude` in the [public CourtFit repository](https://github.com/davidmosiah/courtfit-plugin). A compatible host loads the tennis training skill and the remote CourtFit service. No CourtFit account is required. The host may require its own account or plan.
 
 | Tool | Result |
 | --- | --- |
@@ -20,7 +20,7 @@ The plugin root is `clients/claude` in the [public CourtFit repository](https://
 
 ## Network and privacy
 
-The plugin sends structured exercise requests to [CourtFit](https://plugin.courtfit.app/mcp). Its 200 exercise references stay on the server. Opening or displaying a video can make an additional request to that host. The plugin has no local executable, hooks, background process or file access requirement. It cannot access iPhone workouts, Apple Health, calendars, purchases or private training history. It does not sync a plan.
+The plugin sends structured exercise requests to [CourtFit](https://plugin.courtfit.app/mcp). Its 200 exercise references stay on the server. Opening or displaying a video can make an additional request to that host. The plugin runs no local program or background process and does not need file access. It cannot access iPhone workouts, Apple Health, calendars, purchases or private training history. It does not sync a plan.
 
 The CourtFit service processes the submitted fields in memory without saving a workout history. Network providers may receive operational metadata. Claude handles conversations, tool calls and media according to its own controls and policies. See the [CourtFit service privacy policy](https://plugin.courtfit.app/privacy) and [terms](https://plugin.courtfit.app/terms). For help, use the [support page](https://plugin.courtfit.app/support) or [email support](mailto:support@courtfit.app). Do not send sensitive information to support.
 
