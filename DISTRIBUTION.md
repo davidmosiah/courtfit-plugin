@@ -12,6 +12,8 @@ Also on 13 December 2026, three open submission routes were used once each. The 
 
 Later the same day, four free directory routes were used. MCP Collection accepted a form submission and confirmed that the endpoint answered its MCP handshake; it reviews listings by hand. MCP.Directory reported that this repository had already been submitted, so no new entry was created. TensorBlock/awesome-mcp-servers received pull request #9543 adding one line to `docs/sport.md`. An onboarding request for github.com/mcp was posted on github/github-mcp-server discussion #1257 (comment 20370495); GitHub's registry API returned no CourtFit entry at that time. MCP Market offered only a paid listing and was not used. None of these is listed yet. Do not resubmit.
 
+In the evening, the plugin home page at plugin.courtfit.app (en/pt/es) gained a "Where to find CourtFit" section linking the Claude Directory listing, the Glama connector, the official MCP Registry entry, the Gemini CLI install command, Add to Kiro and this repository. With that page as the backlink to Glama, punkpeye/awesome-remote-mcp-servers received pull request #8349 adding CourtFit to Sports with the Glama badge; its submission check passed. mcpservers.com was not used: its Google sign-in asked for full calendar and contacts access. Grok Build Directory, Stork.ai and LobeHub need the owner's own sign-in and remain pending. Do not open duplicate requests.
+
 The review copy in `listing.json` is content for the publisher to enter. `com.courtfit` metadata is package-owned data, not a claim that Cursor consumes those display fields. Enter the CourtFit name and committed icon in the submission UI if requested. Name uniqueness and final required fields must be checked in that UI.
 
 Sources checked 2026-10-15:
