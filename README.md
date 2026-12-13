@@ -14,6 +14,8 @@ The server checks confirmed equipment, supports, capabilities, experience, match
 
 In Kiro, the button adds the remote MCP server (`https://plugin.courtfit.app/mcp`) with no CourtFit account or key. Kiro asks before each tool call unless you approve the tools yourself.
 
+In Gemini CLI, `gemini extensions install https://github.com/davidmosiah/courtfit-plugin` adds the same server and the tennis training skill from `gemini-extension.json`.
+
 This is an Agent Plugin: `plugin.json`, `mcp.json` and `skills/tennis-training/SKILL.md` live at the package root. A compatible host discovers the skill and connects to the public HTTPS Streamable HTTP MCP endpoint in `mcp.json`. No API key, account, local executable or secret is required by this server. Review your host's connection and data controls before enabling it.
 
 Cursor documents support for the Agent Plugins format. Grok Bot documents installing plugins through its plugin catalog. Availability of this particular plugin in that catalog is subject to marketplace review and host discovery; it has not been established by creating this package. A shared Grok Bot template alone does not install a custom MCP server. See [distribution](DISTRIBUTION.md).

@@ -1,0 +1,10 @@
+{
+  "name": "courtfit",
+  "version": "2.0.0",
+  "description": "Strength for your tennis week: 200 anatomical exercise references with teaching in English, Portuguese and Spanish, and sessions checked against your time, equipment and match timing. Free, read-only, no account.",
+  "mcpServers": {
+    "courtfit-training": {
+      "httpUrl": "https://plugin.courtfit.app/mcp"
+    }
+  }
+}
