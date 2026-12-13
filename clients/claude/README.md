@@ -22,7 +22,7 @@ The plugin root is `clients/claude` in the [public CourtFit repository](https://
 
 The plugin sends structured exercise requests to [CourtFit](https://plugin.courtfit.app/mcp). Its 200 exercise references stay on the server. Opening or displaying a video can make an additional request to that host. The plugin has no local executable, hooks, background process or file access requirement. It cannot access iPhone workouts, Apple Health, calendars, purchases or private training history. It does not sync a plan.
 
-The CourtFit service processes the submitted fields in memory without saving a workout history. Network providers may receive operational metadata. Claude handles conversations, tool calls and media according to its own controls and policies. See the [CourtFit service privacy policy](https://plugin.courtfit.app/privacy) and [contact support](mailto:support@courtfit.app) for help. Do not send sensitive information to support.
+The CourtFit service processes the submitted fields in memory without saving a workout history. Network providers may receive operational metadata. Claude handles conversations, tool calls and media according to its own controls and policies. See the [CourtFit service privacy policy](https://plugin.courtfit.app/privacy) and [terms](https://plugin.courtfit.app/terms). For help, use the [support page](https://plugin.courtfit.app/support) or [email support](mailto:support@courtfit.app). Do not send sensitive information to support.
 
 ## Source and rights
 
