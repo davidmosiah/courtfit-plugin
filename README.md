@@ -10,6 +10,10 @@ The server checks confirmed equipment, supports, capabilities, experience, match
 
 ## Setup and use
 
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=CourtFit&config=%7B%22url%22%3A%22https%3A%2F%2Fplugin.courtfit.app%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
+In Kiro, the button adds the remote MCP server (`https://plugin.courtfit.app/mcp`) with no CourtFit account or key. Kiro asks before each tool call unless you approve the tools yourself.
+
 This is an Agent Plugin: `plugin.json`, `mcp.json` and `skills/tennis-training/SKILL.md` live at the package root. A compatible host discovers the skill and connects to the public HTTPS Streamable HTTP MCP endpoint in `mcp.json`. No API key, account, local executable or secret is required by this server. Review your host's connection and data controls before enabling it.
 
 Cursor documents support for the Agent Plugins format. Grok Bot documents installing plugins through its plugin catalog. Availability of this particular plugin in that catalog is subject to marketplace review and host discovery; it has not been established by creating this package. A shared Grok Bot template alone does not install a custom MCP server. See [distribution](DISTRIBUTION.md).
